@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model ve veri (buyuk dosyalar - GitHub'a gitmesin)
+dataset.csv
+*.joblib
+
+# Node / React
+node_modules/
+dist/
+
+# Ortam
+.env
+.DS_Store
