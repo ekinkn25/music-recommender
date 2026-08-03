@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 
 # Model ve veri (buyuk dosyalar - GitHub'a gitmesin)
-dataset.csv
+dataset_old.csv
 *.joblib
 
 # Node / React
